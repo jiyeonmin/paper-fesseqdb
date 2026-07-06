@@ -1,7 +1,7 @@
 # FeS Cluster Predictor
 
 A Streamlit web application to predict the presence of Iron-Sulfur (FeS) clusters in protein sequences.
-Try the predictor here: 
+Try the predictor here: https://paper-fesseqdb.streamlit.app/
 
 > **Note:** Please ensure your input is a **single-chain sequence** containing only the 20 standard amino acids.
 
